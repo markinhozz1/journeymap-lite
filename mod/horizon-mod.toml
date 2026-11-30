@@ -3,7 +3,6 @@ name = "JourneyMap Lite"
 version = "0.1.0"
 description = "Waypoints, pontos de morte, grade de superfície e modelo WebMap em WASM."
 authors = ["Mark"]
-license = "MIT"
 api = "0.2"
 side = "both"
 capabilities = ["registries"]
