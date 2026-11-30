@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "journeymap_lite:block/waypoint_beacon"
+  }
+}

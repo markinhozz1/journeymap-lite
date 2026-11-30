@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "journeymap_lite:block/waypoint_beacon"
+  }
+}

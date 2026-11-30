@@ -1,0 +1,13 @@
+id = "journeymap_lite"
+name = "JourneyMap Lite"
+version = "0.1.0"
+description = "Waypoints, pontos de morte, grade de superfície e modelo WebMap em WASM."
+authors = ["Mark"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "c881def2ec33d931caac5bf162a592fc4251ae1f5514fc237b0eb49f27499bce1b6c34ac072017683a4531d8abfea385ef2305e183e54e3b532c4337896c1972"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

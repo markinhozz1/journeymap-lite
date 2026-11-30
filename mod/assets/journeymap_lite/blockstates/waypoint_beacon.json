@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "journeymap_lite:block/waypoint_beacon"
+    }
+  }
+}
